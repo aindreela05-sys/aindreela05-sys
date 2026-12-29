@@ -1,0 +1,9 @@
+Your README is ready.
+
+1. Copy README.md and assets/ into your public GitHub profile repository.
+2. Review content and destinations before committing.
+3. Keep a backup of your previous README.
+
+Only cards are included: no automatic navigation links or project directory. Cards without destinations are not linked.
+profile.json and images/ allow optional CLI regeneration. Preview edit highlights are not exported.
+Generated locally in your browser. Nothing was uploaded.

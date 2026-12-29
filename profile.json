@@ -1,0 +1,55 @@
+{
+  "style": "comic",
+  "name": "Aindrila Saha",
+  "username": "aindreela05-sys",
+  "headline": "Building small tools with a little personality.",
+  "colors": {
+    "paper": "#fffdf4",
+    "ink": "#171717",
+    "muted": "#514b43",
+    "accent": "#ffe600",
+    "accentInk": "#171717",
+    "art": "#e34c35",
+    "artInk": "#fffdf4",
+    "secondary": "#2655ca"
+  },
+  "seriesLabel": "FEATURED PROJECTS",
+  "showNumbers": true,
+  "hero": {
+    "enabled": true,
+    "eyebrow": "SELECTED WORK / PROFILE",
+    "showUsername": true,
+    "url": ""
+  },
+  "projects": [
+    {
+      "id": "project-1",
+      "name": "SNSAS",
+      "description": "Smart NFC Student Attendance System (SNSAS) — An open-source, edge-cached IoT terminal run",
+      "category": "Hardware / prototype",
+      "tags": [
+        "Microcontroller",
+        "Desktop tools",
+        "PCB design"
+      ],
+      "url": "https://github.com/aindreela05-sys/SNSAS",
+      "buttonLabel": "Explore project",
+      "showButton": true,
+      "artwork": "none",
+      "imageFit": "contain",
+      "demo": true
+    }
+  ],
+  "moreProjects": {
+    "enabled": true,
+    "title": "MORE IDEAS. MORE BUILDS",
+    "subtitle": "Explore the full collection.",
+    "label": "View all work",
+    "url": ""
+  },
+  "footer": {
+    "enabled": true,
+    "text": "Made with love by Aindrila Saha",
+    "url": ""
+  }
+}
